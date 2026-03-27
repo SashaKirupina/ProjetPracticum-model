@@ -1,0 +1,27 @@
+# Виртуальное окружение
+venv/
+env/
+.env/
+.venv/
+
+# Данные и модели
+data/dataset/
+data/models/
+data/attendance.json
+data/students.json
+
+# Логи и временные файлы
+*.log
+*.pyc
+__pycache__/
+*.bak
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
